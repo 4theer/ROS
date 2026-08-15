@@ -1,4 +1,4 @@
-# Assignment 4 – Installing a Linux System and Running ROS
+# Installing a Linux System and Running ROS
 
 ## Overview
 
