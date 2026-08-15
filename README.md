@@ -171,7 +171,7 @@ The ROS 2 command-line interface was therefore working correctly.
 
 ## Result
 
-The assignment was completed successfully.
+The task was completed successfully.
 
 - **WSL2:** Installed and working
 - **Ubuntu 22.04 LTS:** Installed and working
